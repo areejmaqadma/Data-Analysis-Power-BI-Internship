@@ -2,7 +2,8 @@
  
 An interactive sales dashboard built in Power BI from the Superstore dataset. The raw file had three tables stacked in a single CSV, so I cleaned and split it with Python first, then modeled the clean data as a star schema in Power BI.
  
-![Dashboard](Images/power pi dashboard.png)
+<img width="876" height="490" alt="super store dashboard" src="https://github.com/user-attachments/assets/298fef89-ead1-4400-8da0-f6c00074be3b" />
+
  
 ## Project Overview
  
@@ -35,7 +36,8 @@ Loaded as-is, the People and Returns rows became junk rows with empty values in 
 6. Exported the clean orders to `data/superstore_clean.csv` and used that file in Power BI.
  
  
-## Data Model (Images/data_model.png)
+## Data Model <img width="912" height="494" alt="super store model" src="https://github.com/user-attachments/assets/55e715a0-0aa4-46aa-b8c6-24937a0df176" />
+
  
 | Table | Type | Main columns |
 |---|---|---|
@@ -46,7 +48,8 @@ Loaded as-is, the People and Returns rows became junk rows with empty values in 
  
 All relationships are one-to-many, with a single filter direction from each dimension to the fact table.
  
-![Data model](Images/data_model.png)
+![Data model]<img width="912" height="494" alt="super store model" src="https://github.com/user-attachments/assets/1d4d2571-c29e-49b2-a3b3-ebd6dc2d83cc" />
+
  
 **Design notes**
  
